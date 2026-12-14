@@ -1,0 +1,22 @@
+version: '3.4'
+services:      
+  sonarqube:
+    image: sonarqube:25.2.0.102705-community
+    container_name: sonarqube
+    ports:
+      - "9000:9000"
+    restart: unless-stopped 
+  practica:
+    build: .
+    container_name: practica-invex
+    environment:
+    - datasourceurl=jdbc:mysql://192.168.1.79:3306/ejemplo?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    - datasourceusername=root
+    - datasourcepassword=secret
+    - hibernateddlauto=update
+    - jpashowsql=true
+    restart: always    
+    ports:
+    - 8081:8080  
+      
+      

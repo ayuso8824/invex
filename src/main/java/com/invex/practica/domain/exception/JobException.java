@@ -5,6 +5,6 @@ public class JobException extends RuntimeException {
 	private static final long serialVersionUID = 1L;
 
 	public JobException() {
-		super("Job name cannot be null");
+		super(ExceptionMessages.JOB_NULL_OR_EMPTY);
 	}
 }
