@@ -12,7 +12,7 @@ Microservicio RESTful desarrollado en **Java 17** y **Spring Boot** bajo **Arqui
 * **Mapeo de Objetos:** MapStruct + Lombok
 * **Documentación API:** OpenAPI 3 / Swagger UI
 * **Pruebas y Calidad:** JUnit 5, Mockito, JaCoCo, SonarQube
-* **Contenerización y CI/CD:** Docker, Docker Compose, GitHub Actions
+* **Contenerización y CI/CD:** Docker, Docker Compose
 
 ### Estructura del Proyecto (Hexagonal)
 ```text
