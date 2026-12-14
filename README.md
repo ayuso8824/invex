@@ -40,13 +40,13 @@ com.invex.practica
    git clone https://github.com/ayuso8824/invex
    cd PracticaInvex
    ```
-2. Configurar las credenciales de MySQL en `src/main/resources/application.properties` o mediante variables de entorno:
+2. Configurar las credenciales de MySQL en `src/main/resources/application.properties` o mediante las siguientes variables de entorno:
    ```bash
-   export DB_HOST=localhost
-   export DB_PORT=3306
-   export DB_NAME=ejemplo
-   export DB_USER=root
-   export DB_PASSWORD=secret
+   export datasourceurl="jdbc:mysql://localhost:3306/ejemplo?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true"
+   export datasourceusername=root
+   export datasourcepassword=secret
+   export hibernateddlauto=update
+   export jpashowsql=true
    ```
 3. Compilar y ejecutar:
    ```bash
@@ -89,11 +89,4 @@ com.invex.practica
 
 ---
 
-## Ejecución de Pruebas Unitarias y Cobertura
-
-Para ejecutar las pruebas unitarias con JUnit 5 y Mockito junto con el reporte de cobertura JaCoCo:
-```bash
-mvn clean test jacoco:report
-```
-El reporte HTML de cobertura se genera en: `target/site/jacoco/index.html`.
     
