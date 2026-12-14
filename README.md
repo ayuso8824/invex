@@ -37,7 +37,7 @@ com.invex.practica
 ### Opción 1: Ejecución Local con Maven
 1. Clonar el repositorio:
    ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
+   git clone https://github.com/ayuso8824/invex
    cd PracticaInvex
    ```
 2. Configurar las credenciales de MySQL en `src/main/resources/application.properties` o mediante variables de entorno:
@@ -96,3 +96,4 @@ Para ejecutar las pruebas unitarias con JUnit 5 y Mockito junto con el reporte d
 mvn clean test jacoco:report
 ```
 El reporte HTML de cobertura se genera en: `target/site/jacoco/index.html`.
+    
