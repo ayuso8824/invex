@@ -1,0 +1,273 @@
+{
+	"info": {
+		"_postman_id": "b45a14de-0e57-4b52-a397-7cac5a13f847",
+		"name": "Invex",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/employees/employee",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsidmVudGFhcHBpZCJdLCJ1c2VyX25hbWUiOiJheXVzbzIxMDRAZ21haWwuY29tIiwic2NvcGUiOlsicmVhZCIsIndyaXRlIl0sImV4cCI6MTY4OTg2ODc4MCwiYXV0aG9yaXRpZXMiOlsiQWRtaW5pc3RyYWRvciJdLCJqdGkiOiJmNTVkODU0Ny01MjhiLTRiZmYtYWM0NS00NzgyNTNjN2UxMjkiLCJjbGllbnRfaWQiOiJ2ZW50YWFwcHAifQ.J-HngzUCmWIxZ6FAAA52rHMTJ6TiMAgAVCGb7KPAd34",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "\n    {\n    \"name\": \"Juan\",\n    \"middleName\": \"Carlos\",\n    \"lastName\": \"Ayuso\",\n    \"motherLastName\": \"Pérez\",\n    \"sex\": \"H\",\n    \"birthDate\": \"1995-05-15\",\n    \"job\": \"Desarrollador Java\"\n    }\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees/employee",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"employee"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/employee",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsidmVudGFhcHBpZCJdLCJ1c2VyX25hbWUiOiJheXVzbzIxMDRAZ21haWwuY29tIiwic2NvcGUiOlsicmVhZCIsIndyaXRlIl0sImV4cCI6MTY4OTg2ODc4MCwiYXV0aG9yaXRpZXMiOlsiQWRtaW5pc3RyYWRvciJdLCJqdGkiOiJmNTVkODU0Ny01MjhiLTRiZmYtYWM0NS00NzgyNTNjN2UxMjkiLCJjbGllbnRfaWQiOiJ2ZW50YWFwcHAifQ.J-HngzUCmWIxZ6FAAA52rHMTJ6TiMAgAVCGb7KPAd34",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "\n    {\n    \"name\": \"Juan\",\n    \"middleName\": \"Carlos\",\n    \"lastName\": \"Ayuso\",\n    \"motherLastName\": \"Pérez\",\n    \"sex\": \"H\",\n    \"birthDate\": \"1995-05-15\",\n    \"job\": \"Desarrollador Java\"\n    }\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees/employee",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"employee"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/employee",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsidmVudGFhcHBpZCJdLCJ1c2VyX25hbWUiOiJheXVzbzIxMDRAZ21haWwuY29tIiwic2NvcGUiOlsicmVhZCIsIndyaXRlIl0sImV4cCI6MTY4OTg2ODc4MCwiYXV0aG9yaXRpZXMiOlsiQWRtaW5pc3RyYWRvciJdLCJqdGkiOiJmNTVkODU0Ny01MjhiLTRiZmYtYWM0NS00NzgyNTNjN2UxMjkiLCJjbGllbnRfaWQiOiJ2ZW50YWFwcHAifQ.J-HngzUCmWIxZ6FAAA52rHMTJ6TiMAgAVCGb7KPAd34",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "\n    {\n    \"name\": \"Juan\",\n    \"middleName\": \"Carlos\",\n    \"lastName\": \"Ayuso\",\n    \"motherLastName\": \"Pérez\",\n    \"sex\": \"H\",\n    \"birthDate\": \"1995-05-15\",\n    \"job\": \"Desarrollador Java\"\n    }\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees/employee",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"employee"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/pagination?page=0&size=10",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/employees/pagination?page=0&size=10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"pagination"
+					],
+					"query": [
+						{
+							"key": "page",
+							"value": "0"
+						},
+						{
+							"key": "size",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/5",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsidmVudGFhcHBpZCJdLCJleHAiOjE2ODc3OTk0MjEsInVzZXJfbmFtZSI6ImF5dXNvMjEwNEBnbWFpbC5jb20iLCJqdGkiOiIyMjc3YzRjOC1hZDVmLTQ3YTEtOWIzMC01NWUxYTExYThlZTQiLCJjbGllbnRfaWQiOiJ2ZW50YWFwcHAiLCJzY29wZSI6WyJyZWFkIiwid3JpdGUiXX0.W3Y3Vj5HOLGOwEBK1LR3V4Sq7-Z2jcaa99qAQ4dcLIg",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"value": null,
+							"type": "file"
+						},
+						{
+							"key": "idProyecto",
+							"value": "81",
+							"type": "text"
+						},
+						{
+							"key": "idProyectoDoc",
+							"value": "1",
+							"type": "text"
+						}
+					],
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees/5",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/7",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/employees/7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"7"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/search?name=cris",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/employees/search?name=cris",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"search"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "cris"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/employees/8",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "\n    {\n    \"job\": \"Analista\"\n    }\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees/8",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"8"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
